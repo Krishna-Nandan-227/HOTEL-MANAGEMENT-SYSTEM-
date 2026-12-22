@@ -1,6 +1,6 @@
 # Hotel Management System
 
-A small menu-driven hotel application written in one Java file.
+A small menu-driven hotel application written in three Java files.
 
 ## Features
 
